@@ -1,6 +1,5 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN"
-  "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+<!DOCTYPE html>
+<html lang="en">
 <head>
 <meta name="generator" content="jemdoc, see http://jemdoc.jaboc.net/" />
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
@@ -68,12 +67,29 @@
     }
 }
 
+
+.student-awards {
+    border-left: 3px solid #F56600;
+    padding: 2px 0 2px 12px;
+    margin-top: 14px;
+}
+.student-awards h3 {
+    font-size: 1em;
+    color: #522D80;
+    margin: 0 0 6px;
+    padding: 0;
+    border: none;
+}
+.student-awards ul { margin: 0; padding-left: 18px; list-style: disc; }
+.student-awards li { margin: 4px 0; line-height: 1.45; }
+.award-date { color: #666; font-size: 0.92em; }
+
 </style>
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
 	
-<title>Group Memebers</title>
+<title>Students | Whitney Huang</title>
 </head>
 <body>
 <table summary="Table for page layout." id="tlayout">
@@ -99,7 +115,7 @@
 </td>
 <td id="layout-content">
 	
-<h1>Current and Former Students</h1>
+<h1>Former Students</h1>
 
 
 <div class="student-list">
@@ -132,6 +148,17 @@
         <strong>Current Position:</strong>
         Postdoctoral Fellow, Los Alamos National Laboratory
       </p>
+
+      <div class="student-awards">
+        <h3>Awards and Honors</h3>
+        <ul>
+          <li>ASA Section on Statistics and the Environment (ENVR) Student Paper Award <span class="award-date">(Jan. 2026)</span></li>
+          <li>Georgia Statistics Day 2025 Poster Award, Athens, GA <span class="award-date">(Oct. 2025)</span></li>
+          <li>IMS/ASA Spring Research Conference (SRC) Travel Award, New York, NY <span class="award-date">(June 2025)</span></li>
+          <li>IMSI Travel Awards — Uncertainty Quantification and AI for Complex Systems <span class="award-date">(Mar.–May 2025)</span></li>
+          <li>ASA ENVR Travel Award — Spatial Data Science for the Environment Workshop, Boulder, CO <span class="award-date">(Oct. 2024)</span></li>
+        </ul>
+      </div>
     </div>
   </div>
 
@@ -167,6 +194,14 @@
         Assistant Professor of Statistics, Department of Mathematics and Statistics,
         University of North Florida
       </p>
+
+      <div class="student-awards">
+        <h3>Awards and Honors</h3>
+        <ul>
+          <li>Clemson Graduate Travel Grant <span class="award-date">(Apr. 2023)</span></li>
+          <li>ASA ENVR Travel Award — Environmental and Ecological Statistical Research and Applications with Societal Impacts Workshop, Provo, UT <span class="award-date">(Oct. 2022)</span></li>
+        </ul>
+      </div>
     </div>
   </div>
 
@@ -233,6 +268,20 @@
         <strong>Current Position:</strong>
         Assistant Professor, Department of Statistical Science, Baylor University, Waco, TX
       </p>
+
+      <div class="student-awards">
+        <h3>Awards and Honors</h3>
+        <ul>
+          <li>Outstanding Graduate in Research Award, School of Mathematical and Statistical Sciences, Clemson University <span class="award-date">(Apr. 2023)</span></li>
+          <li>ASA Section on Statistics and the Environment (ENVR) Student Paper Award <span class="award-date">(Jan. 2023)</span></li>
+          <li>Dr. Kenyon Fairey Graduate Fellowship <span class="award-date">(Sep. 2022–May 2023)</span></li>
+          <li>Call Me Doctor Dissertation Completion Grant <span class="award-date">(Aug. 2022–Aug. 2023)</span></li>
+          <li>Student Presentation Award, SC-ASA Palmetto Symposium <span class="award-date">(Apr. 2022)</span></li>
+          <li>IMSI Travel Awards — Confronting Global Climate Change <span class="award-date">(Sep., Oct., Nov. 2022)</span></li>
+          <li>ASA ENVR Travel Award — Environmental and Ecological Statistical Research and Applications with Societal Impacts Workshop, Provo, UT <span class="award-date">(Oct. 2022)</span></li>
+          <li>Clemson Graduate Travel Grant <span class="award-date">(Oct. 2022)</span></li>
+        </ul>
+      </div>
     </div>
   </div>
 
@@ -364,27 +413,33 @@
 
 <div id="footer">
 <div id="footer-text">
-  Page last updated <span id="last-updated"></span>, by
-  <a href="http://jemdoc.jaboc.net/">jemdoc</a>.
-</div>
-
-<script>
-  const d = new Date(document.lastModified);
-  const options = {
-    year: "numeric",
-    month: "2-digit",
-    day: "2-digit",
-    hour: "2-digit",
-    minute: "2-digit",
-    second: "2-digit",
-    timeZoneName: "short"
-  };
-  document.getElementById("last-updated").textContent =
-    d.toLocaleString("en-US", options);
+Last updated: <span id="last-updated">December 15, 2026</span>.
+<script type="text/javascript">
+// Use the latest GitHub commit that changed this particular page.
+(function () {
+  var label = document.getElementById('last-updated');
+  fetch('https://api.github.com/repos/whitneyhuang83/whitneyhuang83.github.io/commits?path=group.html&per_page=1')
+    .then(function (response) {
+      if (!response.ok) throw new Error('GitHub API unavailable');
+      return response.json();
+    })
+    .then(function (commits) {
+      if (!commits.length) return;
+      var date = new Date(commits[0].commit.committer.date);
+      label.textContent = date.toLocaleString('en-US', {
+        year: 'numeric', month: 'long', day: 'numeric',
+        hour: 'numeric', minute: '2-digit',
+        timeZone: 'America/New_York', timeZoneName: 'short'
+      });
+    })
+    .catch(function () { /* Retain the fallback date. */ });
+})();
 </script>
+</div>
 </div>
 </td>
 </tr>
 </table>
+<script>if(window.parent==window){(function(i,s,o,g,r,a,m){i["GoogleAnalyticsObject"]=r;i[r]=i[r]||function(){(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)})(window,document,"script","//www.google-analytics.com/analytics.js","ga");ga("create","UA-41540427-2","auto",{"siteSpeedSampleRate":100});ga("send","pageview");}</script>
 </body>
-<script>if(window.parent==window){(function(i,s,o,g,r,a,m){i["GoogleAnalyticsObject"]=r;i[r]=i[r]||function(){(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)})(window,document,"script","//www.google-analytics.com/analytics.js","ga");ga("create","UA-41540427-2","auto",{"siteSpeedSampleRate":100});ga("send","pageview");}</script></HTML>
+</html>
